@@ -1,0 +1,10 @@
+{
+  "schema": [
+    "tenant_isolation",
+    "owner_read",
+    "owner_write"
+  ],
+  "used": [
+    "tenant_isolation"
+  ]
+}
